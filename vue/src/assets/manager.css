@@ -1,0 +1,88 @@
+/*左侧边栏*/
+.m-aside{
+    width:270px;
+    background-color: #39465C;
+    overflow: hidden;
+    min-height: 100vh;
+}
+/*侧边栏上面logo*/
+.m-sysName{
+    height:70px;
+    display:flex;
+    align-items: center;
+    padding-left: 20px;
+    border-bottom: 1px solid #4c5a73;
+}
+/*侧边栏上面的文字*/
+.m-nameText{
+    color: #e4e7e6;
+    margin-left: 10px;
+    font-size: 18px;
+    font-weight: bold;
+}
+/*侧边栏菜单栏*/
+.el-menu{
+    background-color: rgba(149,109,208,0.71);
+}
+.el-menu.is-active{
+    background-color: #333333;
+}
+.el-submenu__title{/*一级菜单*/
+    color: white;
+    background-color: rgba(149,109,208,0.71);
+}
+
+.el-menu-item.is-active{
+    background-color: rgba(178, 147, 224, 0.98);
+
+}
+
+.el-menu-item{/*二级菜单*/
+    color: white;
+    background-color: rgba(193, 154, 250, 0.71);
+}
+.el-menu-item:hover{
+    background-color: rgba(113, 59, 197, 0.71);
+}
+
+.el-submenu_title{/*悬浮背景色*/
+    background-color: rgba(213, 105, 246, 0.65);
+}
+.el-menu-item.is-active{/*二级菜单选中背景颜色*/
+    background-color: rgba(178, 147, 224, 0.98);
+    font-size: 14px;
+    color: white;
+
+}
+.el-header{
+    background-color: rgba(193, 154, 250, 0.71);
+    border-bottom: 1px solid gainsboro;
+    color: #333333;
+    height: 70px;
+    line-height: 70px;
+}
+.right-container{
+    background-color: #c7d170;
+    height: 100vh;
+}
+
+ .el-header, .el-footer {
+     background-color: rgba(206, 178, 246, 0.71);
+     color: #333;
+     text-align: right;
+     line-height: 60px;
+ }
+
+.el-aside {
+    background-color: rgba(193, 154, 250, 0.71);
+    color: #ffffff;
+
+    line-height: 200px;
+}
+
+.el-main {
+    background-color: #ffffff;
+    color: #333;
+
+}
+
